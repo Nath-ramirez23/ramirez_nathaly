@@ -1,0 +1,317 @@
+/* Reinicio básico para mantener consistencia visual */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Estilos generales del sitio */
+body{
+    font-family:'Montserrat', sans-serif;
+    line-height:1.6;
+    color:#650028;
+}
+
+/* Contenedor reutilizable */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Encabezado principal */
+header{
+    background:#650028;
+    padding:20px 0;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* Distribuye logo y navegación */
+.header-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* Logo principal */
+.logo{
+    width:50px;
+    height:50px;
+    background:#D16383;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:700;
+    border-radius:10px;
+}
+
+/* Menú horizontal */
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+/* Enlaces del menú */
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#EC9AA4;
+}
+
+/* Sección Hero */
+.hero{
+    background:#E4CCB2;
+    padding:100px 0;
+}
+
+/* Distribución de columnas */
+.hero-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+/* Contenedor de texto */
+.hero-text{
+    flex:1;
+}
+
+/* Título principal */
+.hero-text h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+/* Subtítulo */
+.hero-text h2{
+    color:#A93867;
+    margin-bottom:20px;
+}
+
+/* Imagen de perfil */
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #A93867;
+    box-shadow:0 15px 40px rgba(101,0,40,0.25);
+}
+
+/* Botones principales */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:#D16383;
+    color:white;
+    text-decoration:none;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#A93867;
+}
+
+/* Sección Sobre mí */
+.about{
+    background:#ffffff;
+    padding:90px 0;
+    text-align:center;
+}
+
+/* Títulos de sección */
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.2rem;
+}
+
+/* Texto descriptivo */
+.about-text{
+    max-width:800px;
+    margin:auto;
+}
+
+/* Sección proyectos */
+.projects{
+    background:#EC9AA4;
+    padding:100px 0;
+}
+
+/* Cuadrícula de proyectos */
+.project-grid{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* Tarjetas de proyectos */
+.card{
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    max-width:350px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    display:block;
+}
+
+.card-content{
+    padding:20px;
+}
+
+/* Sección habilidades */
+.skills{
+    background:#E4CCB2;
+    padding:100px 0;
+}
+
+/* Cuadrícula de habilidades */
+.skills-grid{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* Tarjetas de habilidades */
+.skill-card{
+    background:#D16383;
+    color:white;
+    padding:30px;
+    border-radius:14px;
+    min-width:220px;
+    text-align:center;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Sección contacto */
+.contact{
+    background:#EC9AA4;
+    padding:100px 0;
+}
+
+/* Distribución del contenido */
+.contact-container{
+    display:flex;
+    gap:50px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+/* Texto motivacional */
+.contact-text{
+    flex:1;
+}
+
+.contact-text h2{
+    font-size:2.8rem;
+    margin-bottom:20px;
+}
+
+/* Formulario */
+.contact-form{
+    flex:1;
+}
+
+/* Organización de campos */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Inputs y textarea */
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-family:'Montserrat', sans-serif;
+}
+
+/* Pie de página */
+footer{
+    background:#650028;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* Redes sociales */
+.social-links{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.social-links a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    color:#EC9AA4;
+}
+
+/* Adaptación para dispositivos móviles */
+@media(max-width:768px){
+
+    .hero-content,
+    .contact-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+    .hero-text h1{
+        font-size:2.2rem;
+    }
+
+    .hero-image img{
+        width:280px;
+        height:280px;
+    }
+}
